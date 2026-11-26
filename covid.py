@@ -429,7 +429,7 @@ st.markdown(
     <p>
         You’re at the ward desk. Each chart is a day-by-day tally of reported cases and deaths,
         country by country. Begin with the wide view, then narrow to one territory and a date
-        range you care about. When two lines look alike, ask what was being tested that week—and
+        range you care about. When two lines look alike, you can ask yourself what was being tested that week—and
         what wasn’t.
     </p>
 </div>
@@ -644,7 +644,7 @@ with col2:
 ### 🧭 SIDEBAR & FOOTER
 ### ----------------------------------------------------
 
-st.sidebar.markdown("## 🏥 COVID Ward")
+st.sidebar.markdown("## COVID Ward")
 st.sidebar.caption("ECDC surveillance demo")
 st.sidebar.markdown(
     """
@@ -655,9 +655,8 @@ st.sidebar.markdown(
 """
 )
 st.sidebar.info(
-    "This file is a slice of Europe’s 2020–2022 daily COVID reports. "
-    "Numbers changed when testing rules changed; use it to spot waves and compare places, "
-    "not as a head count for today."
+    "This page covers a slice of Europe’s 2020–2022 daily COVID reports. "
+    "Numbers changed when testing rules changed; keep that in mind when comparing data, "
 )
 
 st.markdown(
