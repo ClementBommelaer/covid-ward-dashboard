@@ -1,0 +1,6 @@
+__pycache__
+*.pyc
+.venv
+app.py
+stream_test.py
+streamlit-demo-app
